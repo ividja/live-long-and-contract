@@ -1,0 +1,20 @@
+\begin{tabular}{lcccc}
+ & \multicolumn{4}{c}{Own-source test cell}\\
+\cmidrule(lr){2-5}
+Perturbation & Adult A4C & Ped. A4C & CAMUS & ACDC\\
+\cmidrule(lr){1-1}\cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}
+Baseline AUROC (unperturbed) & 0.881$_{\pm 0.019}$ & 0.919$_{\pm 0.007}$ & 0.914$_{\pm 0.013}$ & 0.985$_{\pm 0.003}$\\
+\cmidrule(lr){1-1}\cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}
+Dilate outline by 1 & $-.004_{\pm 0.001}$ & $+.001_{\pm 0.002}$ & $+.000_{\pm 0.007}$ & $-.006_{\pm 0.003}$\\
+Dilate outline by 2 & $-.008_{\pm 0.002}$ & $+.005_{\pm 0.002}$ & $-.008_{\pm 0.008}$ & $-.021_{\pm 0.009}$\\
+Dilate outline by 3 & $-.012_{\pm 0.003}$ & $+.011_{\pm 0.003}$ & $-.017_{\pm 0.007}$ & $-.030_{\pm 0.008}$\\
+Erode outline by 1 & $+.002_{\pm 0.001}$ & $-.003_{\pm 0.002}$ & $+.005_{\pm 0.007}$ & $+.003_{\pm 0.002}$\\
+Erode outline by 2 & $+.004_{\pm 0.002}$ & $-.006_{\pm 0.004}$ & $+.011_{\pm 0.014}$ & $+.011_{\pm 0.002}$\\
+Erode outline by 3 & $+.005_{\pm 0.004}$ & $-.008_{\pm 0.006}$ & $+.007_{\pm 0.014}$ & $+.013_{\pm 0.002}$\\
+Shift outline by 2 & $-.002_{\pm 0.001}$ & $+.000_{\pm 0.004}$ & $-.009_{\pm 0.011}$ & $+.001_{\pm 0.002}$\\
+Shift outline by 4 & $-.003_{\pm 0.003}$ & $-.001_{\pm 0.008}$ & $-.009_{\pm 0.026}$ & $+.002_{\pm 0.002}$\\
+Add noise, fraction of window sd: 0.25 & $-.002_{\pm 0.011}$ & $-.030_{\pm 0.013}$ & $-.137_{\pm 0.054}$ & $-.039_{\pm 0.006}$\\
+Add noise, fraction of window sd: 0.5 & $-.028_{\pm 0.020}$ & $-.047_{\pm 0.019}$ & $-.297_{\pm 0.081}$ & $-.081_{\pm 0.039}$\\
+Every 2nd frame only & $-.004_{\pm 0.003}$ & $-.007_{\pm 0.006}$ & $-.011_{\pm 0.008}$ & $-.012_{\pm 0.003}$\\
+Every 3rd frame only & $-.033_{\pm 0.007}$ & $-.030_{\pm 0.009}$ & $-.004_{\pm 0.017}$ & $-.031_{\pm 0.004}$\\
+\end{tabular}

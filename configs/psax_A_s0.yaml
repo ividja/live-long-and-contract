@@ -1,0 +1,16 @@
+name: psax_A_s0
+seed: 0
+data_seed: 0
+data_root: data/EchoNet/raw/EchoNet-Dynamic
+dataset: ped_psax
+n_train: 3100
+n_val: 300
+base: 16
+depth: 3
+lr: 0.0003
+batch: 64
+steps: 6000
+eval_every: 1500
+lambda_smooth: 1.0
+lambda_inc: 5
+band_k: 7

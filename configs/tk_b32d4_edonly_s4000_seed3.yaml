@@ -1,0 +1,20 @@
+band_k: 7
+base: 32
+batch: 64
+data_root: data/EchoNet/raw/EchoNet-Dynamic
+data_seed: 0
+depth: 4
+eval_every: 2000
+ks:
+- 1
+lambda_inc: 20
+lambda_smooth: 1.0
+lr: 0.0003
+n_train: 7000
+n_val: 300
+name: b32d4_edonly_s4000_seed3
+p_anchor: 0
+pen_ed_only: true
+seed: 3
+steps: 4000
+wall_only: true

@@ -1,0 +1,17 @@
+name: trk3_multik_anchor
+seed: 0
+data_seed: 0
+data_root: data/EchoNet/raw/EchoNet-Dynamic
+n_train: 7000
+n_val: 300
+base: 16
+depth: 3
+lr: 0.0003
+batch: 64
+steps: 4000
+eval_every: 2000
+lambda_smooth: 0.1
+lambda_inc: 0.0
+ks: [1, 2, 4, 8]
+p_anchor: 0.5
+band_k: 7

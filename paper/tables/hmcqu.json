@@ -1,0 +1,110 @@
+{
+ "Ours: heads, 6 wedges": {
+  "regional": {
+   "mean": 0.6767175572519084,
+   "sd": 0.008850786314868134,
+   "n": 5
+  },
+  "patient": {
+   "mean": 0.6629955242966752,
+   "sd": 0.022007334548331845,
+   "n": 5
+  }
+ },
+ "Ours: heads, 12 wedges": {
+  "regional": {
+   "mean": 0.6883593254445636,
+   "sd": 0.011091600925693007,
+   "n": 5
+  },
+  "patient": {
+   "mean": 0.6363011508951407,
+   "sd": 0.01572495233031399,
+   "n": 5
+  }
+ },
+ "Ours: segmenter area": {
+  "regional": {
+   "mean": 0.5,
+   "sd": 0.0,
+   "n": 5
+  },
+  "patient": {
+   "mean": 0.7913203324808185,
+   "sd": 0.027634967137258173,
+   "n": 5
+  }
+ },
+ "EchoNet R(2+1)D-18, fine-tuned (CV)": {
+  "regional": {
+   "mean": 0.6447915527461231,
+   "sd": 0.015087757543512359,
+   "n": 5
+  },
+  "patient": {
+   "mean": 0.8777173913043479,
+   "sd": 0.011080260118685013,
+   "n": 5
+  }
+ },
+ "Logistic regression on tracker trajectories (CV)": {
+  "regional": {
+   "mean": 0.6583860101926989,
+   "sd": 0.008234060638181672,
+   "n": 5
+  },
+  "patient": {
+   "mean": 0.7823209718670078,
+   "sd": 0.008234347146154642,
+   "n": 5
+  }
+ },
+ "Position prior (labels of other folds)": {
+  "regional": {
+   "mean": 0.6489971346704871,
+   "sd": 0.0,
+   "n": 1
+  },
+  "patient": {
+   "mean": 0.5,
+   "sd": 0.0,
+   "n": 1
+  }
+ },
+ "EchoNet R(2+1)D-18, zero-shot EF (fixed checkpoint)": {
+  "regional": {
+   "mean": 0.5,
+   "sd": 0.0,
+   "n": 1
+  },
+  "patient": {
+   "mean": 0.8789961636828645,
+   "sd": 0.026540993112013498,
+   "n": 1
+  }
+ },
+ "Ours: optical flow": {
+  "regional": {
+   "mean": 0.635463374089547,
+   "sd": 0.0,
+   "n": 1
+  },
+  "patient": {
+   "mean": 0.8325607416879796,
+   "sd": 0.0,
+   "n": 1
+  }
+ },
+ "U-Net, normal ED outlines, fixed wedge": {
+  "regional": {
+   "mean": 0.6827172510334871,
+   "sd": 0.004195681321577408,
+   "n": 5
+  },
+  "patient": {
+   "mean": 0.7913203324808185,
+   "sd": 0.027634967137258173,
+   "n": 5
+  }
+ }
+}

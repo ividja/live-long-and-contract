@@ -1,0 +1,39 @@
+# Datasets, caches, trained models, results and logs are not part of the repository
+data/
+runs/
+reports/
+logs/
+external/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.fls
+paper/*.pdf
+
+# Secrets
+.hf_token
+*.token
+.env
+
+# Released weights and hub upload folders (not part of the code repository)
+release_models/
+hf_upload/
+*.pt
+*.ckpt
+
+# Paper sources and rendered figures are not part of the code repository (figures are regenerated into paper/figures/)
+paper/*.tex
+paper/*.cls
+paper/*.sty
+paper/*.bbl
+paper/*.bib
+paper/figures/

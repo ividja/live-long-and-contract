@@ -1,0 +1,20 @@
+\begin{tabular}{llcccc}
+ &  & \multicolumn{3}{c}{By relation} & Overall\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-6}
+ & Variant & In-domain & Same view$^{\ddagger}$ & Cross view$^{\ddagger}$ & All 25\\
+\cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}
+\rotspan{3}{Flow} & Optical flow (training-free) & \underline{0.957$_{\pm 0.000}$} & \textbf{0.950$_{\pm 0.000}$} & \textbf{0.961$_{\pm 0.000}$} & \textbf{0.957$_{\pm 0.000}$} \\
+ & Optical flow + gated segmenter & \textbf{0.960$_{\pm 0.002}$} & \underline{0.941$_{\pm 0.008}$} & \underline{0.961$_{\pm 0.000}$} & \underline{0.954$_{\pm 0.003}$} \\
+ & Optical flow + circuit & 0.935$_{\pm 0.003}$ & 0.923$_{\pm 0.004}$ & 0.934$_{\pm 0.003}$ & 0.931$_{\pm 0.002}$ \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}
+\rotspan{6}{Learned} & Learned tracker (normal hearts) & 0.930$_{\pm 0.005}$ & 0.907$_{\pm 0.004}$ & 0.915$_{\pm 0.005}$ & 0.916$_{\pm 0.003}$ \\
+ & Learned tracker, no incompressibility & 0.933$_{\pm 0.002}$ & 0.924$_{\pm 0.007}$ & 0.924$_{\pm 0.003}$ & 0.926$_{\pm 0.004}$ \\
+ & Learned segmenter & 0.928$_{\pm 0.009}$ & 0.711$_{\pm 0.017}$ & 0.570$_{\pm 0.012}$ & 0.687$_{\pm 0.010}$ \\
+ & Circuit only (shared) & 0.817$_{\pm 0.008}$ & 0.763$_{\pm 0.009}$ & 0.800$_{\pm 0.004}$ & 0.792$_{\pm 0.005}$ \\
+ & Learned tracker + gated segmenter & 0.953$_{\pm 0.003}$ & 0.914$_{\pm 0.008}$ & 0.915$_{\pm 0.005}$ & 0.922$_{\pm 0.005}$ \\
+ & Learned tracker + gated segmenter + circuit & 0.943$_{\pm 0.007}$ & 0.912$_{\pm 0.005}$ & 0.914$_{\pm 0.003}$ & 0.920$_{\pm 0.001}$ \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}
+\rotspan{3}{Variants} & Learned tracker + segmenter, no gate & 0.954$_{\pm 0.004}$ & 0.889$_{\pm 0.010}$ & 0.865$_{\pm 0.008}$ & 0.891$_{\pm 0.007}$ \\
+ & Learned tracker, penalty placed with ES mask & 0.929$_{\pm 0.006}$ & 0.904$_{\pm 0.003}$ & 0.915$_{\pm 0.002}$ & 0.914$_{\pm 0.002}$ \\
+ & Circuit read out by Boolean network & 0.940$_{\pm 0.006}$ & 0.908$_{\pm 0.006}$ & 0.903$_{\pm 0.008}$ & 0.912$_{\pm 0.004}$ \\
+\end{tabular}

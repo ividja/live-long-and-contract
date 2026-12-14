@@ -1,0 +1,62 @@
+{
+ "adult": {
+  "none": 0.893,
+  "dilate 1": 0.888,
+  "dilate 2": 0.884,
+  "dilate 3": 0.88,
+  "erode 1": 0.895,
+  "erode 2": 0.896,
+  "erode 3": 0.897,
+  "shift 2": 0.892,
+  "shift 4": 0.888,
+  "noise 0.25": 0.879,
+  "noise 0.5": 0.845,
+  "every 2nd frame": 0.885,
+  "every 3rd frame": 0.853
+ },
+ "ped_a4c": {
+  "none": 0.926,
+  "dilate 1": 0.929,
+  "dilate 2": 0.932,
+  "dilate 3": 0.935,
+  "erode 1": 0.922,
+  "erode 2": 0.918,
+  "erode 3": 0.918,
+  "shift 2": 0.924,
+  "shift 4": 0.929,
+  "noise 0.25": 0.9,
+  "noise 0.5": 0.879,
+  "every 2nd frame": 0.919,
+  "every 3rd frame": 0.897
+ },
+ "camus": {
+  "none": 0.93,
+  "dilate 1": 0.926,
+  "dilate 2": 0.926,
+  "dilate 3": 0.919,
+  "erode 1": 0.937,
+  "erode 2": 0.951,
+  "erode 3": 0.954,
+  "shift 2": 0.912,
+  "shift 4": 0.888,
+  "noise 0.25": 0.804,
+  "noise 0.5": 0.558,
+  "every 2nd frame": 0.905,
+  "every 3rd frame": 0.902
+ },
+ "acdc": {
+  "none": 0.983,
+  "dilate 1": 0.98,
+  "dilate 2": 0.956,
+  "dilate 3": 0.946,
+  "erode 1": 0.989,
+  "erode 2": 0.996,
+  "erode 3": 0.998,
+  "shift 2": 0.987,
+  "shift 4": 0.983,
+  "noise 0.25": 0.952,
+  "noise 0.5": 0.915,
+  "every 2nd frame": 0.974,
+  "every 3rd frame": 0.952
+ }
+}

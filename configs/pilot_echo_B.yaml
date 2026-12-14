@@ -1,0 +1,15 @@
+name: pilot_echo_B
+seed: 0
+data_seed: 0
+data_root: data/EchoNet/raw/EchoNet-Dynamic
+n_train: 500
+n_val: 100
+base: 16
+depth: 3
+lr: 0.0003
+batch: 64
+steps: 1500
+eval_every: 250
+lambda_smooth: 1.0
+lambda_inc: 5
+band_k: 7

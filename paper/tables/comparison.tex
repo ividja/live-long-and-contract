@@ -1,0 +1,15 @@
+\begin{tabular}{lccccrr}
+ & \multicolumn{3}{c}{By relation} & Overall & \multicolumn{2}{c}{Optical flow against method}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-5}\cmidrule(lr){6-7}
+Method & In-domain & Same view$^{\ddagger}$ & Cross view$^{\ddagger}$ & All 25 & $\Delta$AUROC (\%) [95\% CI] & $p$ (Holm)\\
+\cmidrule(lr){1-1}\cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}\cmidrule(lr){7-7}
+Optical flow (training-free) & 0.957$_{\pm 0.000}$ & \textbf{0.950$_{\pm 0.000}$} & \textbf{0.961$_{\pm 0.000}$} & \textbf{0.957$_{\pm 0.000}$} & - & - \\
+Autoencoder, normal only & 0.536$_{\pm 0.002}$ & 0.530$_{\pm 0.003}$ & 0.480$_{\pm 0.005}$ & 0.507$_{\pm 0.002}$ & $+0.45$ (98~\%) [0.39, 0.50] & $<\!10^{-4}$ \\
+BiomedParse area & 0.900$_{\pm 0.000}$ & \underline{0.910$_{\pm 0.000}$} & \underline{0.893$_{\pm 0.000}$} & \underline{0.900$_{\pm 0.000}$} & $+0.06$ (8~\%) [0.02, 0.09] & $0.008$ \\
+EchoFM~\citep{kim2025echofm} & 0.920$_{\pm 0.005}$ & 0.765$_{\pm 0.013}$ & 0.687$_{\pm 0.028}$ & 0.758$_{\pm 0.015}$ & $+0.20$ (35~\%) [0.14, 0.27] & $<\!10^{-4}$ \\
+EchoCLIP~\citep{christensen2024} & 0.920$_{\pm 0.010}$ & 0.773$_{\pm 0.017}$ & 0.678$_{\pm 0.013}$ & 0.757$_{\pm 0.011}$ & $+0.20$ (34~\%) [0.13, 0.27] & $<\!10^{-4}$ \\
+EchoNet~\citep{ouyang2020,tran2018} & 0.957$_{\pm 0.004}$ & 0.735$_{\pm 0.021}$ & 0.640$_{\pm 0.010}$ & 0.734$_{\pm 0.011}$ & $+0.22$ (39~\%) [0.15, 0.30] & $<\!10^{-4}$ \\
+3D ResNet~\citep{tran2018} & 0.953$_{\pm 0.004}$ & 0.753$_{\pm 0.025}$ & 0.635$_{\pm 0.026}$ & 0.736$_{\pm 0.020}$ & $+0.22$ (40~\%) [0.14, 0.30] & $<\!10^{-4}$ \\
+ResNet-Transformer~\citep{he2016,vaswani2017} & \textbf{0.961$_{\pm 0.005}$} & 0.729$_{\pm 0.024}$ & 0.609$_{\pm 0.019}$ & 0.718$_{\pm 0.016}$ & $+0.24$ (42~\%) [0.17, 0.31] & $<\!10^{-4}$ \\
+U-Net~\citep{ronneberger2015} & \underline{0.958$_{\pm 0.008}$} & 0.736$_{\pm 0.023}$ & 0.589$_{\pm 0.025}$ & 0.710$_{\pm 0.010}$ & $+0.25$ (47~\%) [0.17, 0.33] & $<\!10^{-4}$ \\
+\end{tabular}

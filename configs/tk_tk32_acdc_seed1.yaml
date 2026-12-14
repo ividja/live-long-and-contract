@@ -1,0 +1,21 @@
+band_k: 7
+base: 32
+batch: 64
+data_root: ''
+data_seed: 0
+dataset: acdc
+depth: 4
+eval_every: 2000
+ks:
+- 1
+lambda_inc: 20
+lambda_smooth: 1.0
+lr: 0.0003
+n_train: 3100
+n_val: 480
+name: tk32_acdc_seed1
+p_anchor: 0
+pen_ed_only: true
+seed: 1
+steps: 4000
+wall_only: true

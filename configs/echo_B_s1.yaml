@@ -1,0 +1,15 @@
+name: echo_B_s1
+seed: 1
+data_seed: 0
+data_root: data/EchoNet/raw/EchoNet-Dynamic
+n_train: 7000
+n_val: 300
+base: 16
+depth: 3
+lr: 0.0003
+batch: 64
+steps: 6000
+eval_every: 1000
+lambda_smooth: 1.0
+lambda_inc: 5
+band_k: 7

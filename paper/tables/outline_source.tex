@@ -1,0 +1,12 @@
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{2}{c}{Human} & \multicolumn{2}{c}{Own segmenter \textit{(Ours)}} & \multicolumn{2}{c}{BiomedParse} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Source & Target & Dice & AUROC & Dice & AUROC & Dice & AUROC \\
+\midrule
+Adult & Adult & 1 & 0.958$\pm$0.005 & 0.93 & 0.954$\pm$0.007 & 0.90 & 0.952$\pm$0.006 \\
+Adult & Pediatric$^{\ddagger}$ & 1 & 0.952$\pm$0.009 & 0.87 & 0.944$\pm$0.009 & 0.72 & 0.946$\pm$0.009 \\
+Pediatric & Pediatric & 1 & 0.959$\pm$0.004 & 0.92 & 0.962$\pm$0.002 & 0.72 & 0.956$\pm$0.002 \\
+Pediatric & Adult$^{\ddagger}$ & 1 & 0.943$\pm$0.002 & 0.89 & 0.934$\pm$0.005 & 0.90 & 0.931$\pm$0.003 \\
+\bottomrule
+\end{tabular}
